@@ -1,0 +1,1 @@
+Flask==3.1.0\npandas==2.2.3\nnumpy==2.1.3\nscikit-learn==1.5.2\njoblib==1.4.2\n
